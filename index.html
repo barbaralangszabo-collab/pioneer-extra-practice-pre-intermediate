@@ -2084,7 +2084,19 @@ const database = {
             {e:"cast", d:"all the actors who perform in a play or film", h:"szereplőgárda", x:"The film features an all-star cast.", q:"The entire _____ came on stage at the end of the show."},
             {e:"review", d:"a report in a newspaper or online giving an opinion of a film or book", h:"kritika / ismertető", x:"The new thriller received glowing reviews.", q:"I always read a _____ before buying cinema tickets."},
             {e:"take part in", d:"to participate in an activity or event with other people", h:"részt vesz valamiben", x:"Over 200 students took part in the charity run.", q:"Are you going to _____ the school talent show?"},
-            {e:"cheer on", d:"to shout loudly to encourage a person or team", h:"szurkol / buzdít", x:"Thousands of fans lined the streets to cheer on the runners.", q:"We went to the stadium to _____ our national team."}
+            {e:"cheer on", d:"to shout loudly to encourage a person or team", h:"szurkol / buzdít", x:"Thousands of fans lined the streets to cheer on the runners.", q:"We went to the stadium to _____ our national team."},
+            {e:"disappointment", d:"the sad feeling you have when something is not as good as you hoped", h:"csalódás", x:"Losing in the first round was a huge disappointment for the fans.", q:"Rain on the day of the trip – what a _____!"},
+            {e:"embarrassing", d:"making you feel silly or uncomfortable in front of other people", h:"kínos, ciki", x:"It was embarrassing when my phone rang in the middle of the test.", q:"I called my teacher 'Mum' by mistake. How _____!"},
+            {e:"commentator", a:["commentators"], d:"a person who describes a sports event on TV or radio as it happens", h:"(sport)kommentátor", x:"The commentator shouted 'Goal!' at the top of his voice.", q:"The TV _____ knew every player's name and age."},
+            {e:"equipment", d:"the things you need for a particular activity or sport", h:"felszerelés", x:"The diving school gives you all the equipment you need.", q:"Ice hockey _____ is heavy and quite expensive."},
+            {e:"helmet", a:["helmets"], d:"a hard hat that protects your head", h:"sisak", x:"The cyclist's helmet saved his life when he fell.", q:"You can't ride the motorbike without a _____."},
+            {e:"goggles", d:"special glasses that protect your eyes, e.g. when you swim", h:"(úszó)szemüveg, védőszemüveg", x:"My goggles were full of water after the dive.", q:"Put on your _____ or the chlorine will hurt your eyes."},
+            {e:"parachute", a:["parachutes"], d:"a large piece of cloth that lets you fall slowly from a plane", h:"ejtőernyő", x:"The parachute opened at 1,500 metres.", q:"He jumped out of the plane and pulled the cord of his _____."},
+            {e:"thrill", d:"a strong feeling of excitement and pleasure", h:"izgalom, borzongás", x:"Riding the roller coaster for the first time was a real thrill.", q:"Some people climb mountains just for the _____."},
+            {e:"dribble", d:"to move the ball forward with small kicks or bounces", h:"cselez, labdát vezet", x:"She dribbled past two defenders and passed to her teammate.", q:"In basketball, you have to _____ the ball if you want to move with it."},
+            {e:"bounce", d:"to make a ball hit the ground and come back up", h:"pattogtat, pattan", x:"The ball bounced twice before the goalkeeper caught it.", q:"In tennis, the ball can only _____ once on your side."},
+            {e:"blockbuster", a:["blockbusters"], d:"a very successful film that makes a lot of money", h:"kasszasiker", x:"The superhero film became the biggest blockbuster of the year.", q:"Millions of people queued to see the summer _____."},
+            {e:"hilarious", d:"extremely funny", h:"nagyon vicces", x:"The cat video was hilarious – I watched it ten times.", q:"My uncle's jokes are _____; everybody cries with laughter."}
         ],
         phrasals: [
             { meaning: "to participate in an event or competition", q: "Over 300 runners took part _____ the city charity marathon.", opts: ["in", "on", "at", "with"], ans: "in" },
@@ -2096,7 +2108,13 @@ const database = {
             { meaning: "to display or show something to an audience", q: "The local theatre is putting _____ a musical this weekend.", opts: ["on", "up", "out", "in"], ans: "on" },
             { meaning: "to support a particular sports team", q: "Which football club do you root _____ in the championship?", opts: ["for", "to", "at", "with"], ans: "for" },
             { meaning: "to leave a competition because of an injury", q: "The tennis player had to pull _____ of the match due to a wrist injury.", opts: ["out", "off", "away", "down"], ans: "out" },
-            { meaning: "to achieve a point or goal", q: "Fans were thrilled when their striker scored _____ the final minute.", opts: ["in", "on", "at", "by"], ans: "in" }
+            { meaning: "to achieve a point or goal", q: "Fans were thrilled when their striker scored _____ the final minute.", opts: ["in", "on", "at", "by"], ans: "in" },
+            { meaning: "to disappoint someone who trusted you", q: "You promised to come to my match. Please don't let me _____.", opts: ["down", "off", "out", "up"], ans: "down" },
+            { meaning: "to come to an event (number of people)", q: "Hundreds of fans turned _____ to welcome the team at the airport.", opts: ["out", "in", "off", "over"], ans: "out" },
+            { meaning: "not to have the chance to do something you would enjoy", q: "I was ill, so I missed _____ on the class trip.", opts: ["out", "off", "away", "over"], ans: "out" },
+            { meaning: "to happen in a particular place or time (a film or book)", q: "The film is set _____ London during the Second World War.", opts: ["in", "on", "at", "to"], ans: "in" },
+            { meaning: "to test something new to see if it works", q: "The coach wants to try _____ a new strategy in Saturday's game.", opts: ["out", "on", "off", "in"], ans: "out" },
+            { meaning: "to arrive somewhere in time", q: "The bus was late, but we made _____ to the cinema before the film started.", opts: ["it", "up", "out", "on"], ans: "it" }
         ],
         grammarRules: [
             { title: "Passive Voice: Present Simple & Past Simple", desc: "A szenvedő szerkezetet (be + V3) akkor használjuk, ha maga a cselekvés fontosabb, mint az, aki végzi. Present Simple: am/is/are + V3. Past Simple: was/were + V3.", ex: "Football is played worldwide. / The trophy was won by our school team." },
