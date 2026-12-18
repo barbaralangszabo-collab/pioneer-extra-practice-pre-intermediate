@@ -1774,7 +1774,19 @@ const database = {
             {e:"check in", d:"to register at a hotel or airport upon arrival", h:"bejelentkezik (szállodába / reptéren)", x:"You can check in online 24 hours before your flight.", q:"We can _____ to our hotel room after 2 pm."},
             {e:"set off", d:"to start a journey", h:"útnak indul", x:"We set off early in the morning to avoid traffic.", q:"What time do we need to _____ for the airport tomorrow?"},
             {e:"take off", d:"when an aircraft leaves the ground and begins to fly", h:"felszáll (repülő)", x:"The plane took off smoothly despite the wind.", q:"Please fasten your seatbelts; we are about to _____."},
-            {e:"get away", d:"to go somewhere for a holiday or short break", h:"elutazik / kikapcsolódik", x:"I really need to get away for a few days.", q:"Let's _____ to the countryside this weekend."}
+            {e:"get away", d:"to go somewhere for a holiday or short break", h:"elutazik / kikapcsolódik", x:"I really need to get away for a few days.", q:"Let's _____ to the countryside this weekend."},
+            {e:"expedition", d:"a long journey, especially to explore a place", h:"expedíció, felfedezőút", x:"The expedition crossed the desert on camels.", q:"Scott's _____ reached the South Pole in 1912."},
+            {e:"explorer", d:"a person who travels to places that people know little about", h:"felfedező", x:"The explorer kept a diary of his journey.", q:"Captain Cook was a famous British _____."},
+            {e:"supplies", d:"food, water and other things you need for a journey", h:"készlet, ellátmány", x:"We carried our supplies in big backpacks.", q:"The climbers had enough _____ for ten days."},
+            {e:"aisle seat", d:"a seat next to the passage between rows on a plane", h:"folyosó melletti ülés", x:"I booked an aisle seat so I could walk around.", q:"Can I have an _____? I like to stretch my legs."},
+            {e:"overhead compartment", d:"the cupboard above your seat on a plane", h:"fej feletti csomagtartó", x:"My bag didn't fit in the overhead compartment.", q:"Please put your coats in the _____."},
+            {e:"fasten", a:["fasten"], d:"to close a seat belt, button, etc.", h:"beköt, becsatol", x:"Fasten your seat belt during take-off.", q:"The pilot asked us to _____ our seat belts."},
+            {e:"jet lag", d:"tiredness after a long flight across time zones", h:"időeltolódás okozta fáradtság", x:"I had jet lag for three days after the flight to Tokyo.", q:"Sleep on the plane to avoid _____."},
+            {e:"motion sickness", d:"feeling sick when travelling by car, boat or plane", h:"utazási betegség, tengeribetegség", x:"Ginger tea can help with motion sickness.", q:"My brother suffers from _____, so he always sits in the front seat."},
+            {e:"time zone", d:"an area of the world with the same time", h:"időzóna", x:"London is in a different time zone from Budapest.", q:"When you fly to a new _____, change the time on your watch."},
+            {e:"breathtaking", d:"extremely beautiful or surprising", h:"lélegzetelállító", x:"The view from the castle was breathtaking.", q:"We watched a _____ sunset over the sea."},
+            {e:"hospitable", d:"friendly and generous to guests", h:"vendégszerető", x:"The locals were very hospitable.", q:"Our host family was so _____ – they treated us like their own children."},
+            {e:"ferry", d:"a boat that carries people and cars across water", h:"komp", x:"We took the ferry to the island.", q:"The _____ leaves for Tihany every hour."}
         ],
         phrasals: [
             { meaning: "to reserve tickets or rooms early", q: "It is much cheaper to book your train tickets _____ advance.", opts: ["in", "on", "at", "by"], ans: "in" },
@@ -1786,7 +1798,11 @@ const database = {
             { meaning: "to board a bus, train, or plane", q: "Please have your boarding pass ready before getting _____ the plane.", opts: ["on", "in", "at", "up"], ans: "on" },
             { meaning: "to go to the airport to say goodbye to someone", q: "My whole family came to the airport to see me _____.", opts: ["off", "out", "away", "up"], ans: "off" },
             { meaning: "to collect someone in a car", q: "The hotel shuttle bus will pick us _____ outside Terminal 2.", opts: ["up", "off", "out", "in"], ans: "up" },
-            { meaning: "to be held back or made late", q: "Our departure was delayed _____ two hours because of thick fog.", opts: ["by", "for", "at", "in"], ans: "by" }
+            { meaning: "to be held back or made late", q: "Our departure was delayed _____ two hours because of thick fog.", opts: ["by", "for", "at", "in"], ans: "by" },
+            { meaning: "responsible for something", q: "Who is _____ charge of the expedition?", opts: ["in", "on", "at", "of"], ans: "in" },
+            { meaning: "to reach someone who is in front of you", q: "Walk on – I'll catch up _____ you in a minute.", opts: ["with", "to", "for", "on"], ans: "with" },
+            { meaning: "to have an illness or problem", q: "Many travellers suffer _____ jet lag.", opts: ["from", "of", "with", "by"], ans: "from" },
+            { meaning: "(phrase) at the right time, not late", q: "Our flight landed exactly _____ time.", opts: ["on", "at", "by", "for"], ans: "on" }
         ],
         grammarRules: [
             { title: "Past Perfect Simple", desc: "A Past Perfect Simple-t (had + V3) olyan múltbeli cselekvésre használjuk, amely egy másik múltbeli esemény előtt történt meg ('előidejűség').", ex: "When the police arrived, the thieves had already escaped." },
